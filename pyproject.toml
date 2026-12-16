@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rate-limiter-py"
+version = "0.1.0"
+description = "Four ways to rate limit, side by side, with the trade-offs shown"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Martins Oyedele" }]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/oyedelemartins480-lab/rate-limiter-py"
+
+[tool.setuptools]
+packages = ["ratelimiter"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
